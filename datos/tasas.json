@@ -1,7 +1,7 @@
 {
  "fuente": "MAV, Datos de Mercado (mav-sa.com.ar)",
  "fecha": "2026-11-30",
- "actualizado": "2026-12-01T01:36-03:00",
+ "actualizado": "2026-12-01T04:28-03:00",
  "echeqAvalado": [
   {
    "plazo": "hasta 30 días",
@@ -315,7 +315,7 @@
  "corte": "cierre",
  "cortes": {
   "cierre": {
-   "hora": "01:36",
+   "hora": "04:28",
    "segmentos": {
     "cheque": {
      "$": {

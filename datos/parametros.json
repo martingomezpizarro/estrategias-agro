@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T01:36-03:00",
+ "actualizado": "2026-12-01T04:28-03:00",
  "vol": {
   "soja": {
    "valor": 14.6,
@@ -16,7 +16,7 @@
    "fuente": "CME Group vía Yahoo Finance: volatilidad histórica anualizada de los últimos 60 cierres diarios"
   },
   "trigo": {
-   "valor": 20.6,
+   "valor": 20.5,
    "contrato": "Trigo marzo 2027 (ZWH27)",
    "fecha": "2026-12-01",
    "ventana": 60,
