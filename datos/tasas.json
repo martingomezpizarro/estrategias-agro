@@ -1,325 +1,90 @@
 {
  "fuente": "MAV, Datos de Mercado (mav-sa.com.ar)",
- "fecha": "2026-12-04",
- "actualizado": "2026-12-04T23:27-03:00",
+ "fecha": "2026-12-07",
+ "actualizado": "2026-12-08T00:26-03:00",
  "echeqAvalado": [
-  {
-   "plazo": "hasta 30 días",
-   "desde": 0,
-   "hasta": 30,
-   "tasa": 26.0,
-   "operaciones": 21,
-   "monto": 1684363695
-  },
   {
    "plazo": "31 a 60 días",
    "desde": 31,
    "hasta": 60,
-   "tasa": 25.92,
-   "operaciones": 30,
-   "monto": 3541012194
+   "tasa": 29.0,
+   "operaciones": 1,
+   "monto": 4301952
   },
   {
    "plazo": "61 a 90 días",
    "desde": 61,
    "hasta": 90,
-   "tasa": 26.12,
-   "operaciones": 30,
-   "monto": 3490750987
+   "tasa": 29.0,
+   "operaciones": 1,
+   "monto": 4203750
   },
   {
    "plazo": "91 a 120 días",
    "desde": 91,
    "hasta": 120,
-   "tasa": 27.29,
-   "operaciones": 30,
-   "monto": 2337461115
+   "tasa": 29.0,
+   "operaciones": 1,
+   "monto": 2564073
   },
   {
    "plazo": "121 a 180 días",
    "desde": 121,
    "hasta": 180,
-   "tasa": 27.74,
-   "operaciones": 53,
-   "monto": 2759902771
-  },
-  {
-   "plazo": "181 a 365 días",
-   "desde": 181,
-   "hasta": 400,
-   "tasa": 29.06,
-   "operaciones": 31,
-   "monto": 247061332
+   "tasa": 29.0,
+   "operaciones": 1,
+   "monto": 3379723
   }
  ],
- "pagareUsdAvalado": {
-  "tasa": 7.01,
-  "operaciones": 16,
-  "monto": 757573,
-  "min": 5.0,
-  "max": 9.0
- },
+ "pagareUsdAvalado": null,
  "segmentos": {
   "cheque": {
    "$": {
     "Avalado": {
-     "tasa": 26.62,
-     "operaciones": 195,
-     "monto": 14060552094,
-     "min": 24.0,
-     "max": 35.0,
+     "tasa": 29.0,
+     "operaciones": 4,
+     "monto": 14449498,
+     "min": 29.0,
+     "max": 29.0,
      "tramos": [
       {
-       "plazo": "hasta 30 días",
-       "tasa": 26.0,
-       "operaciones": 21,
-       "monto": 1684363695
-      },
-      {
        "plazo": "31 a 60 días",
-       "tasa": 25.92,
-       "operaciones": 30,
-       "monto": 3541012194
-      },
-      {
-       "plazo": "61 a 90 días",
-       "tasa": 26.12,
-       "operaciones": 30,
-       "monto": 3490750987
-      },
-      {
-       "plazo": "91 a 120 días",
-       "tasa": 27.29,
-       "operaciones": 30,
-       "monto": 2337461115
-      },
-      {
-       "plazo": "121 a 180 días",
-       "tasa": 27.74,
-       "operaciones": 53,
-       "monto": 2759902771
-      },
-      {
-       "plazo": "181 a 365 días",
-       "tasa": 29.06,
-       "operaciones": 31,
-       "monto": 247061332
-      }
-     ]
-    },
-    "Garantizado": {
-     "tasa": 26.76,
-     "operaciones": 42,
-     "monto": 1360803821,
-     "min": 25.0,
-     "max": 27.5,
-     "tramos": [
-      {
-       "plazo": "hasta 30 días",
-       "tasa": 25.81,
-       "operaciones": 17,
-       "monto": 205445939
-      },
-      {
-       "plazo": "31 a 60 días",
-       "tasa": 26.54,
-       "operaciones": 12,
-       "monto": 160930709
-      },
-      {
-       "plazo": "61 a 90 días",
-       "tasa": 26.93,
-       "operaciones": 8,
-       "monto": 75915460
-      },
-      {
-       "plazo": "91 a 120 días",
-       "tasa": 27.0,
+       "tasa": 29.0,
        "operaciones": 1,
-       "monto": 4116788
+       "monto": 4301952
+      },
+      {
+       "plazo": "61 a 90 días",
+       "tasa": 29.0,
+       "operaciones": 1,
+       "monto": 4203750
+      },
+      {
+       "plazo": "91 a 120 días",
+       "tasa": 29.0,
+       "operaciones": 1,
+       "monto": 2564073
       },
       {
        "plazo": "121 a 180 días",
-       "tasa": 27.0,
-       "operaciones": 4,
-       "monto": 914394926
+       "tasa": 29.0,
+       "operaciones": 1,
+       "monto": 3379723
       }
      ]
     },
     "NoGarantizado": {
-     "tasa": 33.32,
-     "operaciones": 276,
-     "monto": 59606077589,
-     "min": 23.0,
-     "max": 50.5,
-     "tramos": [
-      {
-       "plazo": "hasta 30 días",
-       "tasa": 31.85,
-       "operaciones": 38,
-       "monto": 35628160461
-      },
-      {
-       "plazo": "31 a 60 días",
-       "tasa": 35.08,
-       "operaciones": 54,
-       "monto": 17038262138
-      },
-      {
-       "plazo": "61 a 90 días",
-       "tasa": 36.83,
-       "operaciones": 47,
-       "monto": 4745505687
-      },
-      {
-       "plazo": "91 a 120 días",
-       "tasa": 36.49,
-       "operaciones": 40,
-       "monto": 979306130
-      },
-      {
-       "plazo": "121 a 180 días",
-       "tasa": 34.78,
-       "operaciones": 50,
-       "monto": 787385324
-      },
-      {
-       "plazo": "181 a 365 días",
-       "tasa": 37.08,
-       "operaciones": 47,
-       "monto": 427457849
-      }
-     ]
-    }
-   }
-  },
-  "pagare": {
-   "$": {
-    "Avalado": {
-     "tasa": 27.0,
+     "tasa": 40.0,
      "operaciones": 1,
-     "monto": 48045281,
-     "min": 27.0,
-     "max": 27.0,
+     "monto": 46675192,
+     "min": 40.0,
+     "max": 40.0,
      "tramos": [
-      {
-       "plazo": "31 a 60 días",
-       "tasa": 27.0,
-       "operaciones": 1,
-       "monto": 48045281
-      }
-     ]
-    },
-    "NoGarantizado": {
-     "tasa": 31.06,
-     "operaciones": 52,
-     "monto": 35674218795,
-     "min": 18.0,
-     "max": 80.0,
-     "tramos": [
-      {
-       "plazo": "hasta 30 días",
-       "tasa": 24.48,
-       "operaciones": 7,
-       "monto": 6098535327
-      },
-      {
-       "plazo": "31 a 60 días",
-       "tasa": 31.24,
-       "operaciones": 24,
-       "monto": 24390719303
-      },
       {
        "plazo": "61 a 90 días",
-       "tasa": 35.0,
-       "operaciones": 11,
-       "monto": 2829045952
-      },
-      {
-       "plazo": "91 a 120 días",
-       "tasa": 65.0,
+       "tasa": 40.0,
        "operaciones": 1,
-       "monto": 497275204
-      },
-      {
-       "plazo": "121 a 180 días",
-       "tasa": 33.72,
-       "operaciones": 4,
-       "monto": 1693711347
-      },
-      {
-       "plazo": "181 a 365 días",
-       "tasa": 50.49,
-       "operaciones": 5,
-       "monto": 164931663
-      }
-     ]
-    }
-   },
-   "USD": {
-    "Avalado": {
-     "tasa": 7.01,
-     "operaciones": 16,
-     "monto": 757573,
-     "min": 5.0,
-     "max": 9.0,
-     "tramos": [
-      {
-       "plazo": "121 a 180 días",
-       "tasa": 7.04,
-       "operaciones": 5,
-       "monto": 399376
-      },
-      {
-       "plazo": "181 a 365 días",
-       "tasa": 6.7,
-       "operaciones": 7,
-       "monto": 294445
-      }
-     ]
-    },
-    "NoGarantizado": {
-     "tasa": 9.02,
-     "operaciones": 50,
-     "monto": 9782375,
-     "min": 5.5,
-     "max": 15.0,
-     "tramos": [
-      {
-       "plazo": "hasta 30 días",
-       "tasa": 11.23,
-       "operaciones": 4,
-       "monto": 528613
-      },
-      {
-       "plazo": "31 a 60 días",
-       "tasa": 11.67,
-       "operaciones": 5,
-       "monto": 325660
-      },
-      {
-       "plazo": "61 a 90 días",
-       "tasa": 7.7,
-       "operaciones": 12,
-       "monto": 5913497
-      },
-      {
-       "plazo": "91 a 120 días",
-       "tasa": 9.57,
-       "operaciones": 5,
-       "monto": 320768
-      },
-      {
-       "plazo": "121 a 180 días",
-       "tasa": 9.1,
-       "operaciones": 9,
-       "monto": 475375
-      },
-      {
-       "plazo": "181 a 365 días",
-       "tasa": 9.39,
-       "operaciones": 6,
-       "monto": 340609
+       "monto": 46675192
       }
      ]
     }
@@ -330,268 +95,55 @@
  "corte": "cierre",
  "cortes": {
   "cierre": {
-   "hora": "23:27",
+   "hora": "00:26",
    "segmentos": {
     "cheque": {
      "$": {
       "Avalado": {
-       "tasa": 26.62,
-       "operaciones": 195,
-       "monto": 14060552094,
-       "min": 24.0,
-       "max": 35.0,
+       "tasa": 29.0,
+       "operaciones": 4,
+       "monto": 14449498,
+       "min": 29.0,
+       "max": 29.0,
        "tramos": [
         {
-         "plazo": "hasta 30 días",
-         "tasa": 26.0,
-         "operaciones": 21,
-         "monto": 1684363695
-        },
-        {
          "plazo": "31 a 60 días",
-         "tasa": 25.92,
-         "operaciones": 30,
-         "monto": 3541012194
-        },
-        {
-         "plazo": "61 a 90 días",
-         "tasa": 26.12,
-         "operaciones": 30,
-         "monto": 3490750987
-        },
-        {
-         "plazo": "91 a 120 días",
-         "tasa": 27.29,
-         "operaciones": 30,
-         "monto": 2337461115
-        },
-        {
-         "plazo": "121 a 180 días",
-         "tasa": 27.74,
-         "operaciones": 53,
-         "monto": 2759902771
-        },
-        {
-         "plazo": "181 a 365 días",
-         "tasa": 29.06,
-         "operaciones": 31,
-         "monto": 247061332
-        }
-       ]
-      },
-      "Garantizado": {
-       "tasa": 26.76,
-       "operaciones": 42,
-       "monto": 1360803821,
-       "min": 25.0,
-       "max": 27.5,
-       "tramos": [
-        {
-         "plazo": "hasta 30 días",
-         "tasa": 25.81,
-         "operaciones": 17,
-         "monto": 205445939
-        },
-        {
-         "plazo": "31 a 60 días",
-         "tasa": 26.54,
-         "operaciones": 12,
-         "monto": 160930709
-        },
-        {
-         "plazo": "61 a 90 días",
-         "tasa": 26.93,
-         "operaciones": 8,
-         "monto": 75915460
-        },
-        {
-         "plazo": "91 a 120 días",
-         "tasa": 27.0,
+         "tasa": 29.0,
          "operaciones": 1,
-         "monto": 4116788
+         "monto": 4301952
+        },
+        {
+         "plazo": "61 a 90 días",
+         "tasa": 29.0,
+         "operaciones": 1,
+         "monto": 4203750
+        },
+        {
+         "plazo": "91 a 120 días",
+         "tasa": 29.0,
+         "operaciones": 1,
+         "monto": 2564073
         },
         {
          "plazo": "121 a 180 días",
-         "tasa": 27.0,
-         "operaciones": 4,
-         "monto": 914394926
+         "tasa": 29.0,
+         "operaciones": 1,
+         "monto": 3379723
         }
        ]
       },
       "NoGarantizado": {
-       "tasa": 33.32,
-       "operaciones": 276,
-       "monto": 59606077589,
-       "min": 23.0,
-       "max": 50.5,
-       "tramos": [
-        {
-         "plazo": "hasta 30 días",
-         "tasa": 31.85,
-         "operaciones": 38,
-         "monto": 35628160461
-        },
-        {
-         "plazo": "31 a 60 días",
-         "tasa": 35.08,
-         "operaciones": 54,
-         "monto": 17038262138
-        },
-        {
-         "plazo": "61 a 90 días",
-         "tasa": 36.83,
-         "operaciones": 47,
-         "monto": 4745505687
-        },
-        {
-         "plazo": "91 a 120 días",
-         "tasa": 36.49,
-         "operaciones": 40,
-         "monto": 979306130
-        },
-        {
-         "plazo": "121 a 180 días",
-         "tasa": 34.78,
-         "operaciones": 50,
-         "monto": 787385324
-        },
-        {
-         "plazo": "181 a 365 días",
-         "tasa": 37.08,
-         "operaciones": 47,
-         "monto": 427457849
-        }
-       ]
-      }
-     }
-    },
-    "pagare": {
-     "$": {
-      "Avalado": {
-       "tasa": 27.0,
+       "tasa": 40.0,
        "operaciones": 1,
-       "monto": 48045281,
-       "min": 27.0,
-       "max": 27.0,
+       "monto": 46675192,
+       "min": 40.0,
+       "max": 40.0,
        "tramos": [
-        {
-         "plazo": "31 a 60 días",
-         "tasa": 27.0,
-         "operaciones": 1,
-         "monto": 48045281
-        }
-       ]
-      },
-      "NoGarantizado": {
-       "tasa": 31.06,
-       "operaciones": 52,
-       "monto": 35674218795,
-       "min": 18.0,
-       "max": 80.0,
-       "tramos": [
-        {
-         "plazo": "hasta 30 días",
-         "tasa": 24.48,
-         "operaciones": 7,
-         "monto": 6098535327
-        },
-        {
-         "plazo": "31 a 60 días",
-         "tasa": 31.24,
-         "operaciones": 24,
-         "monto": 24390719303
-        },
         {
          "plazo": "61 a 90 días",
-         "tasa": 35.0,
-         "operaciones": 11,
-         "monto": 2829045952
-        },
-        {
-         "plazo": "91 a 120 días",
-         "tasa": 65.0,
+         "tasa": 40.0,
          "operaciones": 1,
-         "monto": 497275204
-        },
-        {
-         "plazo": "121 a 180 días",
-         "tasa": 33.72,
-         "operaciones": 4,
-         "monto": 1693711347
-        },
-        {
-         "plazo": "181 a 365 días",
-         "tasa": 50.49,
-         "operaciones": 5,
-         "monto": 164931663
-        }
-       ]
-      }
-     },
-     "USD": {
-      "Avalado": {
-       "tasa": 7.01,
-       "operaciones": 16,
-       "monto": 757573,
-       "min": 5.0,
-       "max": 9.0,
-       "tramos": [
-        {
-         "plazo": "121 a 180 días",
-         "tasa": 7.04,
-         "operaciones": 5,
-         "monto": 399376
-        },
-        {
-         "plazo": "181 a 365 días",
-         "tasa": 6.7,
-         "operaciones": 7,
-         "monto": 294445
-        }
-       ]
-      },
-      "NoGarantizado": {
-       "tasa": 9.02,
-       "operaciones": 50,
-       "monto": 9782375,
-       "min": 5.5,
-       "max": 15.0,
-       "tramos": [
-        {
-         "plazo": "hasta 30 días",
-         "tasa": 11.23,
-         "operaciones": 4,
-         "monto": 528613
-        },
-        {
-         "plazo": "31 a 60 días",
-         "tasa": 11.67,
-         "operaciones": 5,
-         "monto": 325660
-        },
-        {
-         "plazo": "61 a 90 días",
-         "tasa": 7.7,
-         "operaciones": 12,
-         "monto": 5913497
-        },
-        {
-         "plazo": "91 a 120 días",
-         "tasa": 9.57,
-         "operaciones": 5,
-         "monto": 320768
-        },
-        {
-         "plazo": "121 a 180 días",
-         "tasa": 9.1,
-         "operaciones": 9,
-         "monto": 475375
-        },
-        {
-         "plazo": "181 a 365 días",
-         "tasa": 9.39,
-         "operaciones": 6,
-         "monto": 340609
+         "monto": 46675192
         }
        ]
       }
