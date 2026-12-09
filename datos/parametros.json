@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-08T03:45-03:00",
+ "actualizado": "2026-12-08T21:36-03:00",
  "vol": {
   "soja": {
-   "valor": 13.4,
+   "valor": 13.5,
    "contrato": "Soja mayo 2027 (ZSK27)",
    "fecha": "2026-12-08",
    "ventana": 60,
    "fuente": "CME Group vía Yahoo Finance: volatilidad histórica anualizada de los últimos 60 cierres diarios"
   },
   "maiz": {
-   "valor": 17.6,
+   "valor": 17.7,
    "contrato": "Maíz mayo 2027 (ZCK27)",
    "fecha": "2026-12-08",
    "ventana": 60,
@@ -24,8 +24,8 @@
   }
  },
  "r": {
-  "valor": 4.23,
-  "fecha": "2026-12-07",
+  "valor": 4.25,
+  "fecha": "2026-12-08",
   "fuente": "Rendimiento de las letras del Tesoro de EE.UU. a 13 semanas (^IRX, CBOE vía Yahoo Finance)"
  }
 }
