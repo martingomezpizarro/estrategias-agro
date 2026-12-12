@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T07:17-03:00",
+ "actualizado": "2026-12-12T04:00-03:00",
  "vol": {
   "soja": {
    "valor": 13.3,
@@ -25,7 +25,7 @@
  },
  "r": {
   "valor": 4.24,
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "fuente": "Rendimiento de las letras del Tesoro de EE.UU. a 13 semanas (^IRX, CBOE vía Yahoo Finance)"
  }
 }
