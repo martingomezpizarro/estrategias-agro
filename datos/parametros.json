@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T19:08-03:00",
+ "actualizado": "2026-12-16T22:26-03:00",
  "vol": {
   "soja": {
    "valor": 12.9,
@@ -9,7 +9,7 @@
    "fuente": "CME Group vía Yahoo Finance: volatilidad histórica anualizada de los últimos 60 cierres diarios"
   },
   "maiz": {
-   "valor": 17.0,
+   "valor": 16.9,
    "contrato": "Maíz mayo 2027 (ZCK27)",
    "fecha": "2026-12-16",
    "ventana": 60,
