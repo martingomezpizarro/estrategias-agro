@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-21T18:59-03:00",
+ "actualizado": "2026-12-21T23:10-03:00",
  "vol": {
   "soja": {
-   "valor": 14.4,
+   "valor": 13.9,
    "contrato": "Soja mayo 2027 (ZSK27)",
    "fecha": "2026-12-21",
    "ventana": 60,
@@ -16,7 +16,7 @@
    "fuente": "CME Group vía Yahoo Finance: volatilidad histórica anualizada de los últimos 60 cierres diarios"
   },
   "trigo": {
-   "valor": 19.9,
+   "valor": 19.6,
    "contrato": "Trigo marzo 2027 (ZWH27)",
    "fecha": "2026-12-21",
    "ventana": 60,
