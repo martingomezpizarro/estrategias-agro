@@ -2,9 +2,15 @@
  "fuente": "Cámara Arbitral de Cereales, Bolsa de Comercio de Rosario (precios pizarra)",
  "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
  "nota": "Pesos por tonelada. Promedio ponderado de operaciones del mercado físico de Rosario. En dólares, al A3500 del BCRA de cada fecha.",
- "actualizado": "2026-12-28T20:42-03:00",
+ "actualizado": "2026-12-29T18:07-03:00",
  "granos": {
   "soja": [
+   {
+    "fecha": "2026-12-28",
+    "ars": 580000.0,
+    "a3500": 1629.996,
+    "usd": 355.8
+   },
    {
     "fecha": "2026-12-23",
     "ars": 585000.0,
@@ -28,15 +34,15 @@
     "ars": 570000.0,
     "a3500": 1622.943,
     "usd": 351.2
-   },
-   {
-    "fecha": "2026-12-17",
-    "ars": 560000.0,
-    "a3500": 1617.6793,
-    "usd": 346.2
    }
   ],
   "sorgo": [
+   {
+    "fecha": "2026-12-28",
+    "ars": null,
+    "a3500": 1629.996,
+    "usd": null
+   },
    {
     "fecha": "2026-12-23",
     "ars": null,
@@ -59,17 +65,17 @@
     "fecha": "2026-12-18",
     "ars": null,
     "a3500": 1622.943,
-    "usd": null
-   },
-   {
-    "fecha": "2026-12-17",
-    "ars": null,
-    "a3500": 1617.6793,
     "usd": null
    }
   ],
   "girasol": [
    {
+    "fecha": "2026-12-28",
+    "ars": null,
+    "a3500": 1629.996,
+    "usd": null
+   },
+   {
     "fecha": "2026-12-23",
     "ars": null,
     "a3500": 1629.2208,
@@ -92,15 +98,15 @@
     "ars": null,
     "a3500": 1622.943,
     "usd": null
-   },
-   {
-    "fecha": "2026-12-17",
-    "ars": null,
-    "a3500": 1617.6793,
-    "usd": null
    }
   ],
   "trigo": [
+   {
+    "fecha": "2026-12-28",
+    "ars": 332400.0,
+    "a3500": 1629.996,
+    "usd": 203.9
+   },
    {
     "fecha": "2026-12-23",
     "ars": 332100.0,
@@ -124,15 +130,15 @@
     "ars": 323000.0,
     "a3500": 1622.943,
     "usd": 199.0
-   },
-   {
-    "fecha": "2026-12-17",
-    "ars": 322000.0,
-    "a3500": 1617.6793,
-    "usd": 199.1
    }
   ],
   "maiz": [
+   {
+    "fecha": "2026-12-28",
+    "ars": 287000.0,
+    "a3500": 1629.996,
+    "usd": 176.1
+   },
    {
     "fecha": "2026-12-23",
     "ars": null,
@@ -155,12 +161,6 @@
     "fecha": "2026-12-18",
     "ars": 290700.0,
     "a3500": 1622.943,
-    "usd": 179.1
-   },
-   {
-    "fecha": "2026-12-17",
-    "ars": 289800.0,
-    "a3500": 1617.6793,
     "usd": 179.1
    }
   ]
