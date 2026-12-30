@@ -2,9 +2,21 @@
  "fuente": "Cámara Arbitral de Cereales, Bolsa de Comercio de Rosario (precios pizarra)",
  "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
  "nota": "Pesos por tonelada. Promedio ponderado de operaciones del mercado físico de Rosario. En dólares, al A3500 del BCRA de cada fecha.",
- "actualizado": "2026-12-29T18:07-03:00",
+ "actualizado": "2026-12-30T17:38-03:00",
  "granos": {
   "soja": [
+   {
+    "fecha": "2026-12-30",
+    "ars": 587000.0,
+    "a3500": null,
+    "usd": null
+   },
+   {
+    "fecha": "2026-12-29",
+    "ars": 588000.0,
+    "a3500": 1629.9718,
+    "usd": 360.7
+   },
    {
     "fecha": "2026-12-28",
     "ars": 580000.0,
@@ -22,21 +34,21 @@
     "ars": 577000.0,
     "a3500": 1627.707,
     "usd": 354.5
-   },
-   {
-    "fecha": "2026-12-21",
-    "ars": 580000.0,
-    "a3500": 1627.8935,
-    "usd": 356.3
-   },
-   {
-    "fecha": "2026-12-18",
-    "ars": 570000.0,
-    "a3500": 1622.943,
-    "usd": 351.2
    }
   ],
   "sorgo": [
+   {
+    "fecha": "2026-12-30",
+    "ars": null,
+    "a3500": null,
+    "usd": null
+   },
+   {
+    "fecha": "2026-12-29",
+    "ars": 299700.0,
+    "a3500": 1629.9718,
+    "usd": 183.9
+   },
    {
     "fecha": "2026-12-28",
     "ars": null,
@@ -53,23 +65,23 @@
     "fecha": "2026-12-22",
     "ars": null,
     "a3500": 1627.707,
-    "usd": null
-   },
-   {
-    "fecha": "2026-12-21",
-    "ars": null,
-    "a3500": 1627.8935,
-    "usd": null
-   },
-   {
-    "fecha": "2026-12-18",
-    "ars": null,
-    "a3500": 1622.943,
     "usd": null
    }
   ],
   "girasol": [
    {
+    "fecha": "2026-12-30",
+    "ars": 632190.0,
+    "a3500": null,
+    "usd": null
+   },
+   {
+    "fecha": "2026-12-29",
+    "ars": 631800.0,
+    "a3500": 1629.9718,
+    "usd": 387.6
+   },
+   {
     "fecha": "2026-12-28",
     "ars": null,
     "a3500": 1629.996,
@@ -86,21 +98,21 @@
     "ars": null,
     "a3500": 1627.707,
     "usd": null
-   },
-   {
-    "fecha": "2026-12-21",
-    "ars": null,
-    "a3500": 1627.8935,
-    "usd": null
-   },
-   {
-    "fecha": "2026-12-18",
-    "ars": null,
-    "a3500": 1622.943,
-    "usd": null
    }
   ],
   "trigo": [
+   {
+    "fecha": "2026-12-30",
+    "ars": 335550.0,
+    "a3500": null,
+    "usd": null
+   },
+   {
+    "fecha": "2026-12-29",
+    "ars": 335000.0,
+    "a3500": 1629.9718,
+    "usd": 205.5
+   },
    {
     "fecha": "2026-12-28",
     "ars": 332400.0,
@@ -118,21 +130,21 @@
     "ars": 331895.0,
     "a3500": 1627.707,
     "usd": 203.9
-   },
-   {
-    "fecha": "2026-12-21",
-    "ars": 328650.0,
-    "a3500": 1627.8935,
-    "usd": 201.9
-   },
-   {
-    "fecha": "2026-12-18",
-    "ars": 323000.0,
-    "a3500": 1622.943,
-    "usd": 199.0
    }
   ],
   "maiz": [
+   {
+    "fecha": "2026-12-30",
+    "ars": 289350.0,
+    "a3500": null,
+    "usd": null
+   },
+   {
+    "fecha": "2026-12-29",
+    "ars": 290000.0,
+    "a3500": 1629.9718,
+    "usd": 177.9
+   },
    {
     "fecha": "2026-12-28",
     "ars": 287000.0,
@@ -150,18 +162,6 @@
     "ars": null,
     "a3500": 1627.707,
     "usd": null
-   },
-   {
-    "fecha": "2026-12-21",
-    "ars": 293000.0,
-    "a3500": 1627.8935,
-    "usd": 180.0
-   },
-   {
-    "fecha": "2026-12-18",
-    "ars": 290700.0,
-    "a3500": 1622.943,
-    "usd": 179.1
    }
   ]
  }
