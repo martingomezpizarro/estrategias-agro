@@ -2,14 +2,14 @@
  "fuente": "Cámara Arbitral de Cereales, Bolsa de Comercio de Rosario (precios pizarra)",
  "url": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
  "nota": "Pesos por tonelada. Promedio ponderado de operaciones del mercado físico de Rosario. En dólares, al A3500 del BCRA de cada fecha.",
- "actualizado": "2026-12-30T17:38-03:00",
+ "actualizado": "2026-12-30T21:03-03:00",
  "granos": {
   "soja": [
    {
     "fecha": "2026-12-30",
     "ars": 587000.0,
-    "a3500": null,
-    "usd": null
+    "a3500": 1628.805,
+    "usd": 360.4
    },
    {
     "fecha": "2026-12-29",
@@ -40,7 +40,7 @@
    {
     "fecha": "2026-12-30",
     "ars": null,
-    "a3500": null,
+    "a3500": 1628.805,
     "usd": null
    },
    {
@@ -72,8 +72,8 @@
    {
     "fecha": "2026-12-30",
     "ars": 632190.0,
-    "a3500": null,
-    "usd": null
+    "a3500": 1628.805,
+    "usd": 388.1
    },
    {
     "fecha": "2026-12-29",
@@ -104,8 +104,8 @@
    {
     "fecha": "2026-12-30",
     "ars": 335550.0,
-    "a3500": null,
-    "usd": null
+    "a3500": 1628.805,
+    "usd": 206.0
    },
    {
     "fecha": "2026-12-29",
@@ -136,8 +136,8 @@
    {
     "fecha": "2026-12-30",
     "ars": 289350.0,
-    "a3500": null,
-    "usd": null
+    "a3500": 1628.805,
+    "usd": 177.6
    },
    {
     "fecha": "2026-12-29",
